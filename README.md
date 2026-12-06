@@ -46,4 +46,4 @@ Los diez audios sintéticos suman 158 palabras de referencia; Whisper cometió 3
 
 ## Privacidad y publicación
 
-`env` contiene credenciales de MySQL heredadas de la Práctica 2. No se necesita para este notebook y está excluido mediante `.gitignore`; no debe subirse al repositorio. `modelos_asr/` también está excluido por tamaño. El paquete `entrega_publicable.zip` contiene los archivos necesarios sin credenciales.
+`env` contiene credenciales de MySQL heredadas de la Práctica 2. No se necesita para este notebook y está excluido mediante `.gitignore`; no debe subirse al repositorio. `modelos_asr/` también está excluido por tamaño.
