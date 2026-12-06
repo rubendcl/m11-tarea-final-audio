@@ -15,7 +15,6 @@ Adaptación de la Práctica 2 para recibir MP3, transcribirlos y clasificar **se
 - `resultados/01_comentarios_extraidos.csv`: corpus textual de la Práctica 2 para entrenar los modelos.
 - `generar_audios.py`: regenera los MP3 usando las frases de `Genera audios.txt` y gTTS.
 - `transcribir_audios.py`: transcripción independiente y cálculo de WER.
-- `generar_pdf_tarea_final.py` y `diseno_pdf.css`: recrean el HTML y PDF desde el notebook ya ejecutado.
 
 ## Reproducción local
 
