@@ -44,3 +44,7 @@ La integración GitHub no estaba conectada (`installed: false`), pero el usuario
 ## Publicación completada
 
 El usuario creó el repositorio público `https://github.com/rubendcl/m11-tarea-final-audio`. Se verificó que estaba vacío, se añadió como remoto `origin` y se subió la rama `main` por SSH. Una consulta HTTPS sin autenticación devolvió HTTP 200 para el repositorio, el notebook y el PDF. Se añadieron los enlaces de entrega al notebook, la portada del PDF y este registro para que queden visibles también dentro de los archivos publicados.
+
+## Ampliación de la primera respuesta
+
+Se amplió la respuesta sobre las modificaciones del notebook original con seis cambios concretos: fuente de audio y metadatos, decodificación y transcripción, reutilización de TF-IDF sin ajustar con las muestras de prueba, clasificadores mantenidos, evaluación específica de audio y alcance de las salidas. Se separaron las tablas de sentimiento y aspecto que se recortaban en el PDF. El notebook se ejecutó de nuevo con las diez celdas de código consecutivas y sin errores; el PDF se regeneró y se revisó visualmente.
