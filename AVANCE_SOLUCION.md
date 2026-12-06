@@ -48,3 +48,7 @@ El usuario creó el repositorio público `https://github.com/rubendcl/m11-tarea-
 ## Ampliación de la primera respuesta
 
 Se amplió la respuesta sobre las modificaciones del notebook original con seis cambios concretos: fuente de audio y metadatos, decodificación y transcripción, reutilización de TF-IDF sin ajustar con las muestras de prueba, clasificadores mantenidos, evaluación específica de audio y alcance de las salidas. Se separaron las tablas de sentimiento y aspecto que se recortaban en el PDF. El notebook se ejecutó de nuevo con las diez celdas de código consecutivas y sin errores; el PDF se regeneró y se revisó visualmente.
+
+## Ampliación de las respuestas restantes
+
+Se ampliaron las respuestas 2 a 5: pasos de decodificación y transcripción, cálculo e interpretación de WER, construcción y uso de la matriz TF-IDF, elección y evaluación de los clasificadores, análisis de los dos errores de sentimiento y límites de las diez muestras sintéticas. Se conservaron las salidas ejecutadas porque solo cambió una celda Markdown. Se regeneró el PDF de 13 páginas y se revisaron visualmente las páginas finales de respuestas.
