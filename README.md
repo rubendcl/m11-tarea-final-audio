@@ -2,6 +2,9 @@
 
 Adaptación de la Práctica 2 para recibir MP3, transcribirlos y clasificar **sentimiento** y **aspecto** con TF-IDF y regresión logística.
 
+**Repositorio público:** https://github.com/rubendcl/m11-tarea-final-audio  
+**Notebook:** https://github.com/rubendcl/m11-tarea-final-audio/blob/main/tarea_final_audio.ipynb
+
 ## Archivos principales
 
 - `tarea_final_audio.ipynb`: notebook ejecutado, con código, resultados y respuestas a las cinco preguntas.

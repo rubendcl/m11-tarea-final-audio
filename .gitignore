@@ -3,3 +3,4 @@ __pycache__/
 resultados/*.html
 env
 entrega_publicable.zip
+.publicacion_github/

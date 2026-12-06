@@ -36,7 +36,8 @@ def portada():
   <div class="datos">
     <strong>Módulo:</strong> Gestión de Datos No Estructurados y Multimedia<br />
     <strong>Trabajo:</strong> Tarea final<br />
-    <strong>Contenido:</strong> Notebook ejecutado, transcripciones, TF-IDF, predicciones y respuestas.
+    <strong>Contenido:</strong> Notebook ejecutado, transcripciones, TF-IDF, predicciones y respuestas.<br />
+    <strong>Repositorio:</strong> <a href="https://github.com/rubendcl/m11-tarea-final-audio">github.com/rubendcl/m11-tarea-final-audio</a>
   </div>
   <nav class="indice"><h2>Índice</h2><ol>{enlaces}</ol></nav>
 </section>

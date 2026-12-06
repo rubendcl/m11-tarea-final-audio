@@ -33,4 +33,14 @@ Adaptar la Práctica 2 para recibir audio, transcribirlo y usar TF-IDF y modelos
 
 ## Estado de la entrega
 
-Los archivos locales y el PDF están terminados. Falta publicar o subir `tarea_final_audio.ipynb` para obtener el enlace de Colab o GitHub que pide el enunciado. No hay un repositorio Git configurado en esta carpeta ni una conexión GitHub instalada en esta sesión; se sugirió la integración correspondiente. No se ha publicado ningún archivo.
+Los archivos locales y el PDF están terminados. El enlace de GitHub solicitado ya se obtuvo y se verificó como público; los detalles aparecen en «Publicación completada».
+
+## Preparación para GitHub
+
+El usuario autorizó crear un repositorio público `rubendcl/m11-tarea-final-audio` y publicar el paquete. Se comprobó que la clave SSH local autentica como `rubendcl`; el fingerprint del servidor se contrastó con el publicado por GitHub. Se creó un repositorio Git local en `.publicacion_github/`, con 33 archivos y el commit `af11996` (`Add final audio classification assignment`). El commit usa una dirección `users.noreply.github.com` y no contiene `env`, el modelo Whisper ni el ZIP. `git fsck` terminó sin errores y el árbol de trabajo está limpio.
+
+La integración GitHub no estaba conectada (`installed: false`), pero el usuario creó el repositorio vacío desde la web. La clave SSH permitió completar la publicación sin esa integración.
+
+## Publicación completada
+
+El usuario creó el repositorio público `https://github.com/rubendcl/m11-tarea-final-audio`. Se verificó que estaba vacío, se añadió como remoto `origin` y se subió la rama `main` por SSH. Una consulta HTTPS sin autenticación devolvió HTTP 200 para el repositorio, el notebook y el PDF. Se añadieron los enlaces de entrega al notebook, la portada del PDF y este registro para que queden visibles también dentro de los archivos publicados.
