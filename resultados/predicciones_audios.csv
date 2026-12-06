@@ -1,0 +1,11 @@
+﻿id_comentario,curso,transcripcion,sentimiento,sentimiento_predicho,aspecto,aspecto_predicho,sentimiento_confianza,aspecto_confianza
+AUD-001,Python,"En las sesiones de Python, los ejercicios prácticos me ayudaron muchísimo a entender funciones y diccionarios.",positivo,positivo,ejercicios,ejercicios,0.8600687708235502,0.870727997635717
+AUD-002,Python,En el curso de Python faltaron más ejercicios resueltos para practicar ciclos y manejo de rores.,negativo,negativo,ejercicios,ejercicios,0.9142350436276845,0.9449920260564536
+AUD-003,Bases de datos,"Al realizar el curso de bases de datos, la plataforma presentó fallas al subir las consultas SQVL.",negativo,negativo,plataforma,plataforma,0.899526236764681,0.9258963995658285
+AUD-004,Inteligencia artificial,sobre el curso de Inteligencia Artificial. Las explicaciones de redes neuronales fueron muy claras y ordenadas.,positivo,positivo,explicaciones,explicaciones,0.7847517201315963,0.8000403547170076
+AUD-005,Estadística,El curso de estadística incluye materiales de lectura que revisé durante el módulo de regresión. Lineal.,neutro,negativo,materiales,materiales,0.45383527097125076,0.30864159075256303
+AUD-006,Ciberseguridad,"Después de cursar ciberseguridad, la evaluación final tuvo preguntas ambiguas y poco tiempo.",negativo,positivo,evaluacion,evaluacion,0.5956934551217294,0.9221795186006079
+AUD-007,Excel,Mi opinión sobre Excel es muy buena. Las guías y plantillas descargables facilitaron todo el aprendizaje.,positivo,positivo,materiales,materiales,0.4811231457010958,0.8182594118215658
+AUD-008,Programación,En la formación de programación faltó explicar los pasos intermedios al diseñar algoritmos. Recursivos,negativo,negativo,explicaciones,explicaciones,0.8793952079062006,0.8462855972391538
+AUD-009,Inglés,En las sesiones de inglés la navegación en el aula virtual funcionó sin problemas y todo estuvo. Accessible.,positivo,positivo,plataforma,plataforma,0.9372137832840868,0.9847421984718474
+AUD-010,Bases de datos,El curso de bases de datos tuvo una evaluación justa con criterios claros desde el inicio.,positivo,positivo,evaluacion,evaluacion,0.8305014166881499,0.8184629172416968

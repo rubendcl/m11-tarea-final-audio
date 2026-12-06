@@ -1,0 +1,11 @@
+﻿id_comentario,archivo_audio,duracion_s,idioma,transcripcion,palabras_referencia,errores_palabra,wer
+AUD-001,datos/audios/AUD-001.mp3,8.42,es,"En las sesiones de Python, los ejercicios prácticos me ayudaron muchísimo a entender funciones y diccionarios.",16,0,0.0
+AUD-002,datos/audios/AUD-002.mp3,7.99,es,En el curso de Python faltaron más ejercicios resueltos para practicar ciclos y manejo de rores.,16,1,0.0625
+AUD-003,datos/audios/AUD-003.mp3,8.66,es,"Al realizar el curso de bases de datos, la plataforma presentó fallas al subir las consultas SQVL.",17,1,0.0588
+AUD-004,datos/audios/AUD-004.mp3,8.47,es,sobre el curso de Inteligencia Artificial. Las explicaciones de redes neuronales fueron muy claras y ordenadas.,16,0,0.0
+AUD-005,datos/audios/AUD-005.mp3,8.26,es,El curso de estadística incluye materiales de lectura que revisé durante el módulo de regresión. Lineal.,16,0,0.0
+AUD-006,datos/audios/AUD-006.mp3,7.68,es,"Después de cursar ciberseguridad, la evaluación final tuvo preguntas ambiguas y poco tiempo.",13,0,0.0
+AUD-007,datos/audios/AUD-007.mp3,8.09,es,Mi opinión sobre Excel es muy buena. Las guías y plantillas descargables facilitaron todo el aprendizaje.,16,0,0.0
+AUD-008,datos/audios/AUD-008.mp3,8.62,es,En la formación de programación faltó explicar los pasos intermedios al diseñar algoritmos. Recursivos,14,0,0.0
+AUD-009,datos/audios/AUD-009.mp3,8.45,es,En las sesiones de inglés la navegación en el aula virtual funcionó sin problemas y todo estuvo. Accessible.,18,1,0.0556
+AUD-010,datos/audios/AUD-010.mp3,6.96,es,El curso de bases de datos tuvo una evaluación justa con criterios claros desde el inicio.,16,0,0.0

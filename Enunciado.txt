@@ -1,0 +1,23 @@
+Tarea Final: Adaptación de un modelo de predicción con TF-IDF para datos multimedia
+
+Adaptar el ejercicio desarrollado en la Tarea Practica no2.  para que el sistema pueda recibir información multimedia (audio, imagen o video), procesarla y realizar predicciones mediante técnicas de aprendizaje automático, utilizando obligatoriamente TF-IDF.
+
+A partir del notebook proporcionado en la Tarea Practica no2, cada estudiante deberá modificar y ampliar el código para trabajar con uno de los siguientes tipos de datos de entrada:
+
+Audio: Procesar archivos de audio, convertir su contenido a texto mediante transcripción y utilizar TF-IDF para realizar predicciones.
+Imagen: Procesar imágenes, extraer información textual mediante OCR o generar descripciones de su contenido y aplicar TF-IDF para realizar predicciones.
+Video: Procesar archivos de video, extraer información mediante transcripciones de audio o descripciones de fotogramas y utilizar TF-IDF para realizar predicciones.
+Preguntas de análisis:
+
+¿Qué modificaciones se realizaron al notebook original para procesar datos multimedia?
+¿Cómo se transforma el audio, la imagen o el video en información textual que pueda procesarse mediante TF-IDF?
+¿Qué características se obtienen mediante TF-IDF y cómo contribuyen a la predicción?
+¿Qué modelo de aprendizaje automático se utilizó y qué resultados se obtuvieron?
+¿Qué limitaciones presenta el uso de TF-IDF para analizar información multimedia?
+Entrega: Presentar en PDF capturas del notebook ejecutado, enlace del archivo collab o github, y las respuestas a las preguntas planteadas.
+Se puede entregar como máximo grupo de 2 personas
+
+.env
+comentarios_cursos.txt
+practica.ipynb
+

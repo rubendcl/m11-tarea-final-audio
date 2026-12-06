@@ -1,0 +1,11 @@
+﻿id_comentario,fecha,curso,sentimiento,aspecto,familia,particion
+AUD-001,2025-11-05 10:15,Python,positivo,ejercicios,F-AUD-001,prueba
+AUD-002,2025-11-06 14:20,Python,negativo,ejercicios,F-AUD-002,prueba
+AUD-003,2025-11-07 09:40,Bases de datos,negativo,plataforma,F-AUD-003,prueba
+AUD-004,2025-11-08 16:10,Inteligencia artificial,positivo,explicaciones,F-AUD-004,prueba
+AUD-005,2025-11-09 11:30,Estadística,neutro,materiales,F-AUD-005,prueba
+AUD-006,2025-11-10 18:05,Ciberseguridad,negativo,evaluacion,F-AUD-006,prueba
+AUD-007,2025-11-11 12:45,Excel,positivo,materiales,F-AUD-007,prueba
+AUD-008,2025-11-12 15:50,Programación,negativo,explicaciones,F-AUD-008,prueba
+AUD-009,2025-11-14 08:30,Inglés,positivo,plataforma,F-AUD-009,prueba
+AUD-010,2025-11-15 19:20,Bases de datos,positivo,evaluacion,F-AUD-010,prueba

@@ -1,0 +1,8 @@
+{
+  "audios": 10,
+  "modelo_asr": "faster-whisper base, español, CPU int8",
+  "wer_global": 0.0189873417721519,
+  "vocabulario_tfidf": 1423,
+  "sentimiento_aciertos": 8,
+  "aspecto_aciertos": 10
+}

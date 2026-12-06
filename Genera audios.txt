@@ -1,0 +1,40 @@
+%pip -q install gTTS
+from pathlib import Path
+import pandas as pd
+from gtts import gTTS
+
+Path("/content/datos/audios").mkdir(parents=True, exist_ok=True)
+
+muestras = [
+    ("AUD-001", "2025-11-05 10:15", "Python", "positivo", "ejercicios", "F-AUD-001", "prueba",
+     "En las sesiones de Python, los ejercicios prácticos me ayudaron muchísimo a entender funciones y diccionarios."),
+    ("AUD-002", "2025-11-06 14:20", "Python", "negativo", "ejercicios", "F-AUD-002", "prueba",
+     "En el curso de Python faltaron más ejercicios resueltos para practicar ciclos y manejo de errores."),
+    ("AUD-003", "2025-11-07 09:40", "Bases de datos", "negativo", "plataforma", "F-AUD-003", "prueba",
+     "Al realizar el curso de Bases de datos, la plataforma presentó fallas al subir las consultas SQL."),
+    ("AUD-004", "2025-11-08 16:10", "Inteligencia artificial", "positivo", "explicaciones", "F-AUD-004", "prueba",
+     "Sobre el curso de Inteligencia artificial, las explicaciones de redes neuronales fueron muy claras y ordenadas."),
+    ("AUD-005", "2025-11-09 11:30", "Estadística", "neutro", "materiales", "F-AUD-005", "prueba",
+     "El curso de Estadística incluye materiales de lectura que revisé durante el módulo de regresión lineal."),
+    ("AUD-006", "2025-11-10 18:05", "Ciberseguridad", "negativo", "evaluacion", "F-AUD-006", "prueba",
+     "Después de cursar Ciberseguridad, la evaluación final tuvo preguntas ambiguas y poco tiempo."),
+    ("AUD-007", "2025-11-11 12:45", "Excel", "positivo", "materiales", "F-AUD-007", "prueba",
+     "Mi opinión sobre Excel es muy buena, las guías y plantillas descargables facilitaron todo el aprendizaje."),
+    ("AUD-008", "2025-11-12 15:50", "Programación", "negativo", "explicaciones", "F-AUD-008", "prueba",
+     "En la formación de Programación faltó explicar los pasos intermedios al diseñar algoritmos recursivos."),
+    ("AUD-009", "2025-11-14 08:30", "Inglés", "positivo", "plataforma", "F-AUD-009", "prueba",
+     "En las sesiones de Inglés la navegación en el aula virtual funcionó sin problemas y todo estuvo accesible."),
+    ("AUD-010", "2025-11-15 19:20", "Bases de datos", "positivo", "evaluacion", "F-AUD-010", "prueba",
+     "El curso de Bases de datos tuvo una evaluación justa con criterios claros desde el inicio.")
+]
+
+filas_csv = []
+for aud_id, fecha, curso, sent, asp, fam, part, texto in muestras:
+    gTTS(text=texto, lang="es").save(f"/content/datos/audios/{aud_id}.mp3")
+    filas_csv.append({
+        "id_comentario": aud_id, "fecha": fecha, "curso": curso,
+        "sentimiento": sent, "aspecto": asp, "familia": fam, "particion": part
+    })
+
+pd.DataFrame(filas_csv).to_csv("/content/datos/metadatos_audios.csv", index=False, encoding="utf-8-sig")
+print("Listo: 10 audios (.mp3) y metadatos_audios.csv generados en /content/datos/")

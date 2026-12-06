@@ -1,0 +1,36 @@
+# Tarea final: registro de trabajo
+
+## Objetivo
+
+Adaptar la Práctica 2 para recibir audio, transcribirlo y usar TF-IDF y modelos de aprendizaje automático para predecir sentimiento y aspecto. La entrega pide notebook ejecutado, PDF con resultados y respuestas, y un enlace a Colab o GitHub.
+
+## Material de partida
+
+- `Enunciado.txt` define la tarea y sus cinco preguntas.
+- `Genera audios.txt` proporciona diez frases, etiquetas y metadatos para crear MP3 con gTTS.
+- La carpeta contiene una copia de los datos, notebook y resultados de la Práctica 2.
+- `env` es una credencial heredada de MySQL. Esta tarea no la utiliza y se excluye de la publicación.
+
+## Trabajo realizado
+
+1. Se eligió **audio** como modalidad. `generar_audios.py` leyó las diez muestras definidas en `Genera audios.txt` y creó los MP3 en `datos/audios/`, además de `metadatos_audios.csv` y `referencias_audios.csv`.
+2. Se instaló gTTS para la síntesis. Su restricción de versión de Click entra en conflicto con la biblioteca de descarga del modelo ASR; se restauró Click 8.5.1 para la transcripción. Los MP3 ya están incluidos y gTTS solo se necesita si se desea regenerarlos.
+3. `transcribir_audios.py` descargó el modelo `faster-whisper` base y transcribió realmente los MP3. Se observó una incompatibilidad entre `faster-whisper` 1.2.1 y PyAV 19 al abrir MP3; se resolvió decodificando con `ffmpeg` a señal mono de 16 kHz antes de pasarla al modelo.
+4. Se creó `tarea_final_audio.ipynb`, que reutiliza el procesamiento TF-IDF y la regresión logística de la Práctica 2, entrena con el corpus textual, transcribe los audios, transforma las transcripciones, predice y evalúa. El notebook se ejecutó completo desde un kernel limpio, con diez celdas de código consecutivas y sin errores.
+5. Se generó `resultados/Ruben_Cabrera-TareaFinal.pdf` desde el notebook ejecutado. Incluye portada, índice, código, tablas, gráfico de matrices de confusión y respuestas a las cinco preguntas. `generar_pdf_tarea_final.py` y `diseno_pdf.css` permiten repetir la exportación sin reejecutar el notebook.
+6. Se preparó una entrega publicable con instrucciones en `README.md`, dependencias en `requirements.txt`, `.gitignore` para credenciales y modelos descargados, y `crear_paquete_entrega.py` para generar un ZIP con lista explícita de archivos.
+
+## Resultados verificados
+
+- Audios: 10 archivos MP3 sintéticos, todos con transcripción no vacía.
+- Calidad ASR: 3 errores sobre 158 palabras; WER global **1,90 %**.
+- TF-IDF: **1 423 términos**, matriz de audio de 10 × 1 423 y **195 pesos no nulos**.
+- Clasificación textual original: F1 macro **1,0** en prueba para sentimiento y aspecto.
+- Audio, sentimiento: **8/10** aciertos, exactitud **0,80**, F1 macro **0,553**.
+- Audio, aspecto: **10/10** aciertos, exactitud y F1 macro **1,0**.
+- Los errores de sentimiento son `AUD-005` y `AUD-006`. Las clases inferidas desde el guion original y desde las transcripciones son iguales en las diez muestras; esos dos errores no se deben a la transcripción.
+- El tamaño reducido y la voz sintética limitan la generalización de estas métricas.
+
+## Estado de la entrega
+
+Los archivos locales y el PDF están terminados. Falta publicar o subir `tarea_final_audio.ipynb` para obtener el enlace de Colab o GitHub que pide el enunciado. No hay un repositorio Git configurado en esta carpeta ni una conexión GitHub instalada en esta sesión; se sugirió la integración correspondiente. No se ha publicado ningún archivo.

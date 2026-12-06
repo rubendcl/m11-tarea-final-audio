@@ -1,0 +1,91 @@
+@page {
+  size: letter;
+  margin: 22mm 21mm 19mm;
+  @bottom-center {
+    content: counter(page);
+    font-family: "DejaVu Serif", Georgia, serif;
+    font-size: 9pt;
+    color: #222;
+  }
+}
+
+html { background: #fff; color: #171717; }
+body {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  color: #171717;
+  background: #fff;
+  font-family: "DejaVu Serif", Georgia, serif;
+  font-size: 10.2pt;
+  line-height: 1.34;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.portada {
+  min-height: 230mm;
+  page-break-after: always;
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.portada h1 {
+  font-size: 19pt;
+  font-weight: normal;
+  line-height: 1.2;
+  margin: 13mm 0 3mm;
+  text-align: center;
+}
+.portada .subtitulo { font-size: 12pt; margin: 0 0 13mm; }
+.portada .autor, .portada .fecha { font-size: 11pt; margin: 0 0 7mm; }
+.portada .logo { width: 47mm; height: auto; margin: 11mm auto 13mm; clip-path: inset(4px); }
+.portada .datos { text-align: left; margin: 0 0 9mm; line-height: 1.35; }
+.portada .indice { text-align: left; margin-top: 1mm; }
+.portada .indice h2 { font-size: 14pt; margin: 0 0 4mm; }
+.portada .indice ol { margin: 0; padding-left: 7mm; }
+.portada .indice li { margin: 1.3mm 0; }
+.portada .indice a { color: #171717; text-decoration: none; }
+
+h1, h2, h3 { font-family: "DejaVu Serif", Georgia, serif; text-align: left; color: #171717; }
+h1 { font-size: 14.2pt; margin: 7mm 0 2mm; font-weight: bold; }
+h2 { font-size: 11.6pt; margin: 5mm 0 2mm; }
+h3 { font-size: 10.5pt; margin: 4mm 0 1.5mm; }
+p { margin: 0 0 2.5mm; }
+h1, h2, h3, table, figure { break-inside: avoid; }
+h1, h2, h3 { break-after: avoid; }
+
+div.sourceCode, pre:not(.sourceCode) {
+  margin: 2.5mm 0 4mm;
+  padding: 2.2mm 2.8mm;
+  background: #f6f6f6;
+  border-left: 1.1mm solid #d6d6d6;
+  border-radius: 0;
+  overflow: visible;
+  break-inside: auto;
+}
+pre, code, pre > code.sourceCode {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 7.3pt;
+  line-height: 1.25;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+code:not(pre code) { font-size: 8.6pt; }
+pre.sourceCode span, pre.sourceCode a { color: #222 !important; text-decoration: none !important; }
+
+div.output { margin: 2mm 0 4mm; break-inside: auto; }
+div.output pre { margin: 0; border-left-color: #b9b9b9; background: #fafafa; }
+div.output img, div.output svg, figure img { display: block; max-width: 100%; height: auto; margin: 2mm auto; }
+table { width: 100%; border-collapse: collapse; font-size: 8pt; margin: 2mm 0 4mm; }
+th, td { padding: 1.4mm 1.7mm; border-bottom: 0.25mm solid #d3d3d3; text-align: left; vertical-align: top; }
+th { border-top: 0.45mm solid #333; border-bottom: 0.45mm solid #333; font-weight: bold; }
+tr { break-inside: avoid; }
+blockquote { border-left: 0.6mm solid #999; color: #333; }
+a { color: #202020; }
+
+@media screen {
+  body { max-width: 175mm; margin: 0 auto; padding: 16mm; }
+  .portada { min-height: 250mm; }
+}

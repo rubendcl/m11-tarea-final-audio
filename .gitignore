@@ -1,0 +1,5 @@
+modelos_asr/
+__pycache__/
+resultados/*.html
+env
+entrega_publicable.zip
